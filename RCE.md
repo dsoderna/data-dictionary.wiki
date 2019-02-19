@@ -6,5 +6,5 @@ Determines value of customer in terms of normalized energy usage. Flattens natur
 
 ***
 
-#### Example: Joe's Garage is a 1.4 RCE account
-#### Primary Reference Entity: `rce_by_customer` in `whdb`
+##### Example: _Joe's Garage is a 1.4 RCE account_
+##### Primary Reference Entity: [rce_by_customer](rce_by_customer) in [whdb](whdb)
