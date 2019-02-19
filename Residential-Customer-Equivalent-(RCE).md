@@ -1,0 +1,10 @@
+# Residential Customer Equivalent ```RCE```
+
+A unit of measures used by the energy industry to denote the typical annual commodity consumption by a single-family residential customer. A single RCE represents 1,000 therms of natural gas or 10,000 kWh of electricity.
+
+Determines value of customer in terms of normalized energy usage. Flattens natural curve, irregularity in per-bill energy usage.
+
+***
+
+#### Example: Joe's Garage is a 1.4 RCE account
+#### Primary Reference Entity: `rce_by_customer` in `whdb`
