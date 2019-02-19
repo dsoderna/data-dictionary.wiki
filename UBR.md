@@ -1,3 +1,3 @@
 # Utility Bill Ready ```UBR```
 
-[Utility](Utility) presents an [invoice](invoice) to the [customer](customer) including [supplier charges](supplier_charges) with line items provided by the [supplier](supplier).
+A [Utility](Utility) who presents [invoices](invoice) to [customers](customer) that include [supplier charges](supplier_charges) containing line items provided by the [supplier](supplier).
